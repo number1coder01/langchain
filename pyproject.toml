@@ -1,0 +1,25 @@
+[project]
+name = "updatedlangchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kaartik Arora", email = "kaartikarora0001@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.0",
+    "langchain-groq>=1.1.3",
+    "langchain-nvidia-ai-endpoints>=1.5.0",
+    "langchain-openai>=1.7.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+updatedlangchain = "updatedlangchain:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
